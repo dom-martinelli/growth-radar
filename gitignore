@@ -1,0 +1,26 @@
+# Secrets — never commit these
+.env
+*.key
+secrets.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Vector store (large, regenerated automatically)
+rag/chroma_db/
+
+# Experiment outputs (too large for git; use .csv files selectively)
+results/
+results_zscore/
+
+# Mac junk
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
