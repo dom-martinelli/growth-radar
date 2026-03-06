@@ -35,10 +35,10 @@ import numpy as np
 #  (or set them as environment variables — the script checks both)
 # ═══════════════════════════════════════════════════════════════════
 
-OPENAI_API_KEY    = os.getenv("OPENAI_API_KEY",    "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")   
+OPENAI_API_KEY    = os.getenv("OPENAI_API_KEY",    "[insert your key here]")   
 
-ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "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")   # console.anthropic.com/settings/keys
-GOOGLE_API_KEY    = os.getenv("GOOGLE_API_KEY",    "AIzaSyC-I0sh6lNwi3jJOpGRZxdT7GG27_4mt8A")   # aistudio.google.com/app/apikey
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "[insert your key here]")   # console.anthropic.com/settings/keys
+GOOGLE_API_KEY    = os.getenv("GOOGLE_API_KEY",    "[insert your key here]")   # aistudio.google.com/app/apikey
 
 # ═══════════════════════════════════════════════════════════════════
 #  MODEL REGISTRY — add or remove models here without touching
